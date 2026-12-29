@@ -22,8 +22,11 @@ export const ADMINROUTES: RouteInfo[] = [
   { path: '/log', title: 'Logs', icon: 'update', class: '', claim: "GetLogDtoQuery" }
 ];
 
-export const USERROUTES: RouteInfo[] = [ 
-  //{ path: '/log', title: 'Logs', icon: 'update', class: '', claim: "GetLogDtoQuery" }
+export const USERROUTES: RouteInfo[] = [
+    { path: '/washing-home', title: 'Washing Sections', icon: 'local_laundry_service', class: '', claim: '' },
+    { path: '/order-definition', title: 'Order Definition', icon: 'receipt_long', class: '', claim: '' },
+    { path: '/machine-definition', title: 'Machine Definition', icon: 'build', class: '', claim: '' },
+    { path: '/defect-definition', title: 'Defect Definition', icon: 'warning', class: '', claim: '' }
 ];
 
 @Component({
@@ -54,9 +57,12 @@ export class SidebarComponent implements OnInit {
       return true;
   };
 
-  checkClaim(claim:string):boolean{
-    return this.authService.claimGuard(claim)
-  }
+    checkClaim(claim: string): boolean {
+        if (!claim) {
+            return true;
+        }
+        return this.authService.claimGuard(claim);
+    }
   ngOnDestroy() {
     if (!this.authService.loggedIn()) {
       this.authService.logOut();

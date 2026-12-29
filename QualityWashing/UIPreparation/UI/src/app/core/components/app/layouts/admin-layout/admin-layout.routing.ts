@@ -1,3 +1,7 @@
+import { WashingHomeComponent } from 'app/quality-washing/washing-home.component';
+import { OrderDefinitionComponent } from 'app/quality-washing/order-definition.component';
+import { MachineDefinitionComponent } from 'app/quality-washing/machine-definition.component';
+import { DefectDefinitionComponent } from 'app/quality-washing/defect-definition.component';
 import { Routes } from '@angular/router';
 import { GroupComponent } from 'app/core/components/admin/group/group.component';
 import { LanguageComponent } from 'app/core/components/admin/language/language.component';
@@ -22,6 +26,10 @@ export const AdminLayoutRoutes: Routes = [
     { path: 'language',       component: LanguageComponent,canActivate:[LoginGuard]},
     { path: 'translate',      component: TranslateComponent,canActivate:[LoginGuard]},
     { path: 'operationclaim', component: OperationClaimComponent,canActivate:[LoginGuard]},
-    { path: 'log',            component: LogDtoComponent,canActivate:[LoginGuard]}
+    { path: 'log', component: LogDtoComponent, canActivate: [LoginGuard] },
+    { path: 'washing-home', component: WashingHomeComponent, canActivate: [LoginGuard] },
+    { path: 'order-definition', component: OrderDefinitionComponent, canActivate: [LoginGuard] },
+    { path: 'machine-definition', component: MachineDefinitionComponent, canActivate: [LoginGuard] },
+    { path: 'defect-definition', component: DefectDefinitionComponent, canActivate: [LoginGuard] }
     
 ];

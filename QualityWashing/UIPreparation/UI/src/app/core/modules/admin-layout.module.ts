@@ -1,3 +1,7 @@
+import { WashingHomeComponent } from 'app/quality-washing/washing-home.component';
+import { OrderDefinitionComponent } from 'app/quality-washing/order-definition.component';
+import { MachineDefinitionComponent } from 'app/quality-washing/machine-definition.component';
+import { DefectDefinitionComponent } from 'app/quality-washing/defect-definition.component';
 import { NgModule } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { CommonModule } from '@angular/common';
@@ -71,7 +75,11 @@ import { SweetAlert2Module } from '@sweetalert2/ngx-sweetalert2';
         LanguageComponent,
         TranslateComponent,
         OperationClaimComponent,
-        LogDtoComponent
+        LogDtoComponent,
+        WashingHomeComponent,
+        OrderDefinitionComponent,
+        MachineDefinitionComponent,
+        DefectDefinitionComponent
 
     ]
 })
