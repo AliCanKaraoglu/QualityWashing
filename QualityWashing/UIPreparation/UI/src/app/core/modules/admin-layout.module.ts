@@ -1,3 +1,6 @@
+import { MatAutocompleteModule } from '@angular/material/autocomplete';
+import { MatSlideToggleModule } from '@angular/material/slide-toggle';
+import { ControlStartComponent } from 'app/quality-washing/control-start.component';
 import { WashingHomeComponent } from 'app/quality-washing/washing-home.component';
 import { OrderDefinitionComponent } from 'app/quality-washing/order-definition.component';
 import { MachineDefinitionComponent } from 'app/quality-washing/machine-definition.component';
@@ -55,6 +58,8 @@ import { SweetAlert2Module } from '@sweetalert2/ngx-sweetalert2';
         MatPaginatorModule,
         MatSortModule,
         MatCheckboxModule,
+        MatAutocompleteModule,
+        MatSlideToggleModule,
         NgbModule,
         NgMultiSelectDropDownModule,
         SweetAlert2Module,
@@ -79,7 +84,8 @@ import { SweetAlert2Module } from '@sweetalert2/ngx-sweetalert2';
         WashingHomeComponent,
         OrderDefinitionComponent,
         MachineDefinitionComponent,
-        DefectDefinitionComponent
+        DefectDefinitionComponent,
+        ControlStartComponent
 
     ]
 })
