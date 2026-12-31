@@ -1,3 +1,4 @@
+import { ControlActiveComponent } from 'app/quality-washing/control-active.component';
 import { ControlStartComponent } from 'app/quality-washing/control-start.component';
 import { WashingHomeComponent } from 'app/quality-washing/washing-home.component';
 import { OrderDefinitionComponent } from 'app/quality-washing/order-definition.component';
@@ -32,6 +33,7 @@ export const AdminLayoutRoutes: Routes = [
     { path: 'order-definition', component: OrderDefinitionComponent, canActivate: [LoginGuard] },
     { path: 'machine-definition', component: MachineDefinitionComponent, canActivate: [LoginGuard] },
     { path: 'defect-definition', component: DefectDefinitionComponent, canActivate: [LoginGuard] },
-    { path: 'control-start/:section', component: ControlStartComponent, canActivate: [LoginGuard] }
+    { path: 'control-start/:section', component: ControlStartComponent, canActivate: [LoginGuard] },
+    { path: 'control-active/:controlId', component: ControlActiveComponent, canActivate: [LoginGuard] }
     
 ];

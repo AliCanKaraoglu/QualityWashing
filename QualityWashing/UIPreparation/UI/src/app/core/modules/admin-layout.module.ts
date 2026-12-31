@@ -1,3 +1,4 @@
+import { ControlActiveComponent } from 'app/quality-washing/control-active.component';
 import { MatAutocompleteModule } from '@angular/material/autocomplete';
 import { MatSlideToggleModule } from '@angular/material/slide-toggle';
 import { ControlStartComponent } from 'app/quality-washing/control-start.component';
@@ -85,7 +86,8 @@ import { SweetAlert2Module } from '@sweetalert2/ngx-sweetalert2';
         OrderDefinitionComponent,
         MachineDefinitionComponent,
         DefectDefinitionComponent,
-        ControlStartComponent
+        ControlStartComponent,
+        ControlActiveComponent
 
     ]
 })

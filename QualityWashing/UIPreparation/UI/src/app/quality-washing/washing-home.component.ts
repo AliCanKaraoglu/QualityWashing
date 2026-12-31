@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+ï»¿import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 import { LangService } from './lang.service';
 
@@ -34,10 +34,10 @@ import { LangService } from './lang.service';
 })
 export class WashingHomeComponent {
     sections = [
-        { code: 'Zemin', label: 'ZEMÝN' },
+        { code: 'Zemin', label: 'ZEMÄ°N' },
         { code: 'Random', label: 'RANDOM' },
         { code: 'E-flow', label: 'E-FLOW' },
-        { code: 'Notr', label: 'NÖTR' }
+        { code: 'Notr', label: 'NÃ–TR' }
     ];
 
     constructor(public lang: LangService, private router: Router) { }
